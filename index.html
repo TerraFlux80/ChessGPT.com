@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChessGPT</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="chatView">
+  <header>♞ ChessGPT</header>
+  <div id="chat"></div>
+  <div id="bar"><button id="plus" title="Create position">+</button>
+    <input id="msg" placeholder="Ask about chess…" autocomplete="off"><button id="send">Send</button></div>
+</section>
+<section id="editView" hidden>
+  <header>Position editor</header>
+  <div id="editor">
+    <div id="board"></div>
+    <div id="side">
+      <div id="palette"></div>
+      <label>Side to move <select id="turn"><option value="w">White</option><option value="b">Black</option></select></label>
+      <button id="start">Start position</button><button id="clear">Clear board</button>
+      <button id="import" class="primary">Import</button><button id="back">Cancel</button>
+    </div>
+  </div>
+</section>
+<script src="script.js"></script></body></html>
